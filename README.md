@@ -1,16 +1,33 @@
-# React + Vite
+ Oxy_Genius
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Oxy_Genius is a project that focuses on analyzing environmental data and improving airflow, oxygen distribution, and sustainability using technology.
 
-Currently, two official plugins are available:
+Problem Statement
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+In many urban areas, people face problems like poor air circulation, heat zones, and uneven oxygen distribution. There is no simple system to analyze these issues and provide clear insights.
 
-## React Compiler
+Solution
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Oxy_Genius helps to study environmental data, identify problem areas, and suggest better solutions using simulations and analysis. It aims to support smarter planning and a healthier environment.
 
-## Expanding the ESLint configuration
+About
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This project helps to:
+
+Study environmental conditions
+
+Identify problem areas
+
+Provide better solutions using data
+
+Technologies
+
+HTML, CSS, JavaScript
+
+Python / Node.js
+
+GitHub
+
+Purpose
+
+The main aim of this project is to build a smart and useful system for environmental analysis and future planning.
